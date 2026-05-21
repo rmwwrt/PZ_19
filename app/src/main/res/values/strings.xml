@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">PR19_Sviridov</string>
+
+    <string name="date_time">Дата и время появятся здесь</string>
+
+    <string name="view_date">Показать дату</string>
+
+    <string name="view_time">Показать время</string>
+
+    <string name="open_dialog">Открыть диалог</string>
+
+    <string name="input_text">Введите текст</string>
+
+    <string name="current_date_time">
+    Текущая дата и время:\n%s
+    </string>
+
+    <string name="dialog_result">
+    Данные из диалога:\n%s
+    </string>
+</resources>
